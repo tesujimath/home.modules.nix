@@ -30,12 +30,6 @@ in
           home-manager-switch --override-input tesujimath-modules "''${HOME_MANAGER_FLAKE_REF_ATTR%/home.nix*}/home.modules.nix" "$@"
         }
       '';
-
-      profileExtra = ''
-
-        # OrbStack integration
-        source ~/.orbstack/shell/init.zsh 2>/dev/null || :
-      '';
     };
   };
 }
