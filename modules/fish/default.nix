@@ -44,7 +44,7 @@ in
           '';
 
           home-manager-switch-with-local-tesujimath-modules.body = ''
-            home-manager-switch --override-input tesujimath-modules (string replace -r '/home\.nix.*' /home.modules.nix $HOME_MANAGER_FLAKE_REF_ATTR)
+            home-manager-switch --override-input tesujimath-modules (string replace -r '/home\.nix.*' /home.modules.nix $HOME_MANAGER_FLAKE_REF_ATTR) $argv
           '';
         };
 

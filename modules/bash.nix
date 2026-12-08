@@ -32,7 +32,7 @@ in
         }
 
         home-manager-switch-with-local-tesujimath-modules() {
-          home-manager-switch --override-input tesujimath-modules "''${HOME_MANAGER_FLAKE_REF_ATTR%/home.nix*}/home.modules.nix"
+          home-manager-switch --override-input tesujimath-modules "''${HOME_MANAGER_FLAKE_REF_ATTR%/home.nix*}/home.modules.nix" "$@"
         }
 
         ${if cfg.profile.conda-root != null then ''
