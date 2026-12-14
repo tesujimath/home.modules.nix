@@ -197,8 +197,8 @@ in
           notion = {
             owner = mkDefault "makenotion";
             repo = mkDefault "skills";
-            rev = mkDefault "423af2bf546cd0354e5cc871017251945d9ad14f";
-            hash = mkDefault "sha256-rzT+jXI+hwoXvqS/ln6PT2juxzFsDoKGIOygkJWCM94=";
+            rev = mkDefault "10e976aa591995fd60c75ef13beba1a8aa827fcc";
+            hash = mkDefault "sha256-nQOkVo6OYgPiXGHLlBqJcLXrqTSjVhVGoQELH6dHTkg=";
             skills = mkDefault {
               notion-cli = "skills/notion-cli";
             };
