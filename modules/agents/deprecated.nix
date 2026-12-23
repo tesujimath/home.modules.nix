@@ -20,7 +20,6 @@ in
   imports = map renamed [
     [ "agent-shell-support" "enable" ]
     [ "claude" "enable" ]
-    [ "goose" "enable" ]
     [ "oh-my-pi" "enable" ]
     [ "skills" "enable" ]
   ];
