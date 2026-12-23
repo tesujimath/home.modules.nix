@@ -10,7 +10,6 @@
     ./cursor.nix
     ./deprecated.nix
     (import ./dirge.nix { inherit flakePkgs; })
-    ./pi.nix
     ./skills.nix
   ];
 }
