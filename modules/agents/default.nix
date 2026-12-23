@@ -12,6 +12,5 @@
     (import ./dirge.nix { inherit flakePkgs; })
     ./pi.nix
     ./skills.nix
-    (import ./oh-my-pi.nix { inherit flakePkgs; })
   ];
 }
